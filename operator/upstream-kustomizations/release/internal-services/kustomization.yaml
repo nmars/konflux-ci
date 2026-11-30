@@ -1,6 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
-  - https://github.com/redhat-appstudio/internal-services/config/crd?ref=7b53cd5715e2a38178eaa932f0fd89d87c9919b0
+  - https://github.com/redhat-appstudio/internal-services/config/crd?ref=3d37ec2d71327f7aa18f4280ee6372a3292e9600
 
 namespace: release-service
